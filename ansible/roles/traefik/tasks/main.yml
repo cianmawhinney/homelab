@@ -18,7 +18,7 @@
 - name: Create app container
   community.general.docker_container:
     name: traefik
-    image: traefik:2.11@sha256:d2534a2c70a3795a4927b2e52af7966a51dcb4434a97bb8bd4def4661ed7c19a
+    image: traefik:2.11@sha256:0fd3d6997038331779393a8ca68cd9e7977a7808ae58978608e1be9870b83bf1
     pull: true
     image_name_mismatch: recreate
     network_mode: host # any port open in the container is bound to the host
