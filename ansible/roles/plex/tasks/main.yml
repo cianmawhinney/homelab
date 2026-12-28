@@ -11,7 +11,7 @@
 - name: Create Plex server container
   community.general.docker_container:
     name: plex-app
-    image: linuxserver/plex:1.43.5@sha256:31e4c2de666cd130bc389133b6c63af08912559d992370e52822f8f229185aef
+    image: linuxserver/plex:1.43.6@sha256:61b02a5581f539c418fd3aea890852ca35609ca8f47dba84283586cc168a1292
     pull: true
     image_name_mismatch: recreate
     network_mode: default
